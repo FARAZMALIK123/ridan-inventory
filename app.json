@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Ridan Inventory ERP",
+    "slug": "ridan-inventory-erp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ridan.inventoryerp",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Allow access to microphone to record bill instructions.",
+        "NSCameraUsageDescription": "Allow access to camera to take photos of bills."
+      }
+    },
+    "android": {
+      "package": "com.ridan.inventoryerp",
+      "versionCode": 1,
+      "permissions": [
+        "RECORD_AUDIO",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "5a24d994-1d8e-4ef2-a907-2159db71c425"
+      }
+    }
+  }
+}
