@@ -1,0 +1,8 @@
+{
+  "name": "Ridan Inventory",
+  "description": "Enterprise restaurant and warehouse inventory management system with stock tracking, vendor bills, goods issue notes, demand requisitions, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
